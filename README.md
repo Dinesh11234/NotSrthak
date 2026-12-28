@@ -1,5 +1,6 @@
 ## Hi there 👋
 
+https://discord.com/users/1366428260526850130
 <!--
 **NotSrthak/NotSrthak** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
